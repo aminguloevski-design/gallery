@@ -1,0 +1,18 @@
+.gallery {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+img {
+    object-fit: contain;
+    border-radius: 10px;
+    transition: transform 0.5s;
+    box-shadow: 0 px -10px 100px purple;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
